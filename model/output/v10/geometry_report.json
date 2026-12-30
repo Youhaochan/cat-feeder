@@ -1,0 +1,628 @@
+{
+  "geometric_checks": 1205,
+  "print_envelopes_mm": {
+    "shell": [
+      207.0,
+      164.0,
+      167.0
+    ],
+    "base": [
+      188.1,
+      160.0,
+      27.0
+    ],
+    "drive_cage": [
+      42.0,
+      52.0,
+      117.7
+    ],
+    "bearing_keeper": [
+      33.6,
+      43.6,
+      3.1
+    ],
+    "hopper": [
+      148.8,
+      148.8,
+      99.6
+    ],
+    "lid": [
+      154.0,
+      154.0,
+      8.2
+    ],
+    "hopper_latch": [
+      15.4,
+      9.13,
+      8.98
+    ],
+    "liner": [
+      126.5,
+      129.25,
+      28.8
+    ],
+    "separator": [
+      113.2,
+      114.9,
+      6.0
+    ],
+    "upper_rotor": [
+      51.97,
+      51.97,
+      13.05
+    ],
+    "lower_rotor": [
+      105.26,
+      105.26,
+      18.65
+    ],
+    "knob": [
+      20.4,
+      20.4,
+      6.0
+    ],
+    "chute": [
+      78.0,
+      99.0,
+      83.0
+    ],
+    "chute_key": [
+      54.6,
+      4.6,
+      9.5
+    ],
+    "bowl": [
+      154.0,
+      150.0,
+      45.0
+    ],
+    "shaft": [
+      81.5,
+      13.3,
+      13.3
+    ],
+    "outer_spacer": [
+      21.7,
+      21.7,
+      2.0
+    ],
+    "inner_spacer": [
+      10.6,
+      10.6,
+      2.0
+    ],
+    "retainer": [
+      10.6,
+      10.6,
+      7.3
+    ]
+  },
+  "hopper_unlock_degrees": 24.0,
+  "upper_rotor_phase_deg": 45.0,
+  "upper_sweep_diameter_mm": 60.0,
+  "rotor_sets": {
+    "standard": {
+      "blades_per_rotor": 4,
+      "phase_deg": 45.0,
+      "upper_height_mm": 5,
+      "lower_height_mm": 9,
+      "upper_floor_gap_mm": 1.2,
+      "lower_floor_gap_mm": 1.15,
+      "lower_headroom_mm": 10.35
+    },
+    "thin": {
+      "blades_per_rotor": 4,
+      "phase_deg": 45.0,
+      "upper_height_mm": 3.5,
+      "lower_height_mm": 6,
+      "upper_floor_gap_mm": 0.3,
+      "lower_floor_gap_mm": 0.3,
+      "lower_headroom_mm": 14.2
+    },
+    "large": {
+      "blades_per_rotor": 3,
+      "phase_deg": 60.0,
+      "upper_height_mm": 3.5,
+      "lower_height_mm": 4,
+      "upper_floor_gap_mm": 1.2,
+      "lower_floor_gap_mm": 1.15,
+      "lower_headroom_mm": 15.35
+    }
+  },
+  "bowl_release_lift_mm": 3.8,
+  "static_opening_gauge_diameter_mm": 16,
+  "coaxial_drivetrain": {
+    "motor_face_z_mm": 73.0,
+    "intershaft_gap_mm": 7.5,
+    "motor_insertion_mm": 5.5,
+    "nominal_large_bore_depth_mm": 11.0,
+    "nominal_step_clearance_mm": 2.0,
+    "main_shaft_insertion_mm": 9.0,
+    "d_socket_clearance_mm": 0.22,
+    "retainer_gap_mm": 0.2,
+    "m3_pilot_diameter_mm": 2.5,
+    "insert_pilot_diameter_mm": 4.5
+  },
+  "chute_exit_floor_to_ground_mm": 53.0,
+  "chute_exit_above_bowl_rim_mm": 8.0,
+  "chute_exit_inside_bowl_inner_edge_mm": 13.48,
+  "outlet_ray_count": 25,
+  "outlet_largest_sampled_drop_to_chute_mm": 17.03,
+  "pending_physical_checks": [
+    "snap fit, creep and repeated release",
+    "full-hopper motor starting torque",
+    "particle flow and portion size",
+    "bayonet and fastener fit",
+    "slicing/support removal"
+  ],
+  "stl_checks": {
+    "shaft": {
+      "triangles": 2130,
+      "boundary_or_nonmanifold_edges": 0,
+      "inconsistent_edges": 0,
+      "degenerate_triangles": 0,
+      "components": 1,
+      "bounds_min_mm": [
+        -40.75,
+        -6.649127960205078,
+        0.0034874659031629562
+      ],
+      "bounds_max_mm": [
+        40.75,
+        6.649127960205078,
+        13.300000190734863
+      ],
+      "sha256": "209108a3255c9255d03ea362d23d22540cd520ddb61d86fca6156e5c83ce0550"
+    },
+    "outer_spacer": {
+      "triangles": 776,
+      "boundary_or_nonmanifold_edges": 0,
+      "inconsistent_edges": 0,
+      "degenerate_triangles": 0,
+      "components": 1,
+      "bounds_min_mm": [
+        -10.84430980682373,
+        -10.848577499389648,
+        0.0
+      ],
+      "bounds_max_mm": [
+        10.850000381469727,
+        10.848577499389648,
+        2.0
+      ],
+      "sha256": "7f9ca5da8d2ee3f2773858cf911c64854cb194001dca8022acc409c1aa05b24b"
+    },
+    "inner_spacer": {
+      "triangles": 776,
+      "boundary_or_nonmanifold_edges": 0,
+      "inconsistent_edges": 0,
+      "degenerate_triangles": 0,
+      "components": 1,
+      "bounds_min_mm": [
+        -5.297220706939697,
+        -5.299304962158203,
+        0.0
+      ],
+      "bounds_max_mm": [
+        5.300000190734863,
+        5.299304962158203,
+        2.0
+      ],
+      "sha256": "e2e1a852419cc537f72110fbb66423928fff455d71fab61fa932f552e9eb18f8"
+    },
+    "retainer": {
+      "triangles": 776,
+      "boundary_or_nonmanifold_edges": 0,
+      "inconsistent_edges": 0,
+      "degenerate_triangles": 0,
+      "components": 1,
+      "bounds_min_mm": [
+        -5.297220706939697,
+        -5.299304962158203,
+        0.0
+      ],
+      "bounds_max_mm": [
+        5.300000190734863,
+        5.299304962158203,
+        7.300000190734863
+      ],
+      "sha256": "bc03c3858aeb3a3cf23f1be3cf25ee030a7265b1743216984ff0d4b176013d06"
+    },
+    "shell": {
+      "triangles": 5188,
+      "boundary_or_nonmanifold_edges": 0,
+      "inconsistent_edges": 0,
+      "degenerate_triangles": 0,
+      "components": 1,
+      "bounds_min_mm": [
+        -103.5,
+        -82.0,
+        -9.673441518295856e-15
+      ],
+      "bounds_max_mm": [
+        103.5,
+        82.0,
+        167.0
+      ],
+      "sha256": "4b04cfdc7308d5b540d82de06b143e0a48cbeb3aa85d284a7634de093f2038a6"
+    },
+    "base": {
+      "triangles": 8124,
+      "boundary_or_nonmanifold_edges": 0,
+      "inconsistent_edges": 0,
+      "degenerate_triangles": 0,
+      "components": 1,
+      "bounds_min_mm": [
+        -94.05000305175781,
+        -80.0,
+        0.0
+      ],
+      "bounds_max_mm": [
+        94.05000305175781,
+        80.0,
+        27.0
+      ],
+      "sha256": "08c4a753650c241f84e2eaa7498cd83e913592afb68090f5d1970fc3a2c9a40b"
+    },
+    "drive_cage": {
+      "triangles": 6316,
+      "boundary_or_nonmanifold_edges": 0,
+      "inconsistent_edges": 0,
+      "degenerate_triangles": 0,
+      "components": 1,
+      "bounds_min_mm": [
+        -21.0,
+        -26.0,
+        0.0
+      ],
+      "bounds_max_mm": [
+        21.0,
+        26.0,
+        117.69999694824219
+      ],
+      "sha256": "0ac37b5b2a96f25a9b9d907c0a8f9a08b8e6b09da2e7555feebcd8f999049564"
+    },
+    "bearing_keeper": {
+      "triangles": 2564,
+      "boundary_or_nonmanifold_edges": 0,
+      "inconsistent_edges": 0,
+      "degenerate_triangles": 0,
+      "components": 1,
+      "bounds_min_mm": [
+        -16.799999237060547,
+        -21.799999237060547,
+        0.0
+      ],
+      "bounds_max_mm": [
+        16.799999237060547,
+        21.799999237060547,
+        3.0999999046325684
+      ],
+      "sha256": "cc54753fecd8a19795283f0dda997e9871ba73049faba417daa107c764334ccd"
+    },
+    "hopper": {
+      "triangles": 4024,
+      "boundary_or_nonmanifold_edges": 0,
+      "inconsistent_edges": 0,
+      "degenerate_triangles": 0,
+      "components": 1,
+      "bounds_min_mm": [
+        -74.3609848022461,
+        -74.39024353027344,
+        -9.110177313865955e-15
+      ],
+      "bounds_max_mm": [
+        74.4000015258789,
+        74.39024353027344,
+        99.5999984741211
+      ],
+      "sha256": "94e29f9e4396a00e0c7e5393ca6e49c9e8a63eea2c2a6d60344af6dff6511fa7"
+    },
+    "lid": {
+      "triangles": 1160,
+      "boundary_or_nonmanifold_edges": 0,
+      "inconsistent_edges": 0,
+      "degenerate_triangles": 0,
+      "components": 1,
+      "bounds_min_mm": [
+        -76.9596176147461,
+        -76.98990631103516,
+        -9.428543964453903e-15
+      ],
+      "bounds_max_mm": [
+        77.0,
+        76.98990631103516,
+        8.199999809265137
+      ],
+      "sha256": "830d4b8007befff5da2f87b524e5829d5dec442e0bd2398b766058b093087263"
+    },
+    "hopper_latch": {
+      "triangles": 804,
+      "boundary_or_nonmanifold_edges": 0,
+      "inconsistent_edges": 0,
+      "degenerate_triangles": 0,
+      "components": 1,
+      "bounds_min_mm": [
+        -7.699999809265137,
+        -4.567397117614746,
+        0.00016570917796343565
+      ],
+      "bounds_max_mm": [
+        7.699999809265137,
+        4.567320823669434,
+        8.976846694946289
+      ],
+      "sha256": "6ab84e70b82732c2707e446722aac74b3fdeebfa4b06c75e06483305d6ed43ee"
+    },
+    "liner": {
+      "triangles": 2474,
+      "boundary_or_nonmanifold_edges": 0,
+      "inconsistent_edges": 0,
+      "degenerate_triangles": 0,
+      "components": 1,
+      "bounds_min_mm": [
+        -63.24990463256836,
+        -64.61670684814453,
+        9.999999406318238e-08
+      ],
+      "bounds_max_mm": [
+        63.25,
+        64.61494445800781,
+        28.799999237060547
+      ],
+      "sha256": "da30f671bf4fa8e858fa3adc1f629ba8733dc522d40573c88559b80edad4d24f"
+    },
+    "separator": {
+      "triangles": 954,
+      "boundary_or_nonmanifold_edges": 0,
+      "inconsistent_edges": 0,
+      "degenerate_triangles": 0,
+      "components": 1,
+      "bounds_min_mm": [
+        -56.58222198486328,
+        -57.44257736206055,
+        9.999999406318238e-08
+      ],
+      "bounds_max_mm": [
+        56.599998474121094,
+        57.44964599609375,
+        6.0
+      ],
+      "sha256": "1d74e1b6c75447503f8408576f1be93a10b22244fb4969097f985d2c31222a80"
+    },
+    "upper_rotor": {
+      "triangles": 3606,
+      "boundary_or_nonmanifold_edges": 0,
+      "inconsistent_edges": 0,
+      "degenerate_triangles": 0,
+      "components": 1,
+      "bounds_min_mm": [
+        -25.986488342285156,
+        -25.986488342285156,
+        1.0000002248489182e-07
+      ],
+      "bounds_max_mm": [
+        25.986488342285156,
+        25.986488342285156,
+        13.050000190734863
+      ],
+      "sha256": "795f8c8ae6d25a7c94dc49c2a88904627d4bbb1593ceeeb0f2b70705fa3132a4"
+    },
+    "lower_rotor": {
+      "triangles": 6822,
+      "boundary_or_nonmanifold_edges": 0,
+      "inconsistent_edges": 0,
+      "degenerate_triangles": 0,
+      "components": 1,
+      "bounds_min_mm": [
+        -52.63056182861328,
+        -52.63056182861328,
+        1.0000002248489182e-07
+      ],
+      "bounds_max_mm": [
+        52.63056182861328,
+        52.63056182861328,
+        18.649999618530273
+      ],
+      "sha256": "702b9c72ccedcb994ed814a705191fde4c486027f0a541ede19700fb17a1d012"
+    },
+    "knob": {
+      "triangles": 1164,
+      "boundary_or_nonmanifold_edges": 0,
+      "inconsistent_edges": 0,
+      "degenerate_triangles": 0,
+      "components": 1,
+      "bounds_min_mm": [
+        -10.194650650024414,
+        -10.198662757873535,
+        0.0
+      ],
+      "bounds_max_mm": [
+        10.199999809265137,
+        10.198662757873535,
+        6.0
+      ],
+      "sha256": "75675529ae455737b129155d7c35c3ec9facc277793cfca3f4147dd243d4ae25"
+    },
+    "chute": {
+      "triangles": 1276,
+      "boundary_or_nonmanifold_edges": 0,
+      "inconsistent_edges": 0,
+      "degenerate_triangles": 0,
+      "components": 1,
+      "bounds_min_mm": [
+        -39.0,
+        -49.5,
+        1.0000000116860974e-07
+      ],
+      "bounds_max_mm": [
+        39.0,
+        49.5,
+        83.0
+      ],
+      "sha256": "98de8060cc127ec323f0a483e15db486007d7054a2eca033b7d5dfccf4a55df4"
+    },
+    "chute_key": {
+      "triangles": 800,
+      "boundary_or_nonmanifold_edges": 0,
+      "inconsistent_edges": 0,
+      "degenerate_triangles": 0,
+      "components": 1,
+      "bounds_min_mm": [
+        -27.299999237060547,
+        -2.299999952316284,
+        0.0
+      ],
+      "bounds_max_mm": [
+        27.299999237060547,
+        2.299999952316284,
+        9.5
+      ],
+      "sha256": "c3f7515926ec40e863f44b959372aed7bfed7705f50b518c9e54ea5a11b27480"
+    },
+    "bowl": {
+      "triangles": 2942,
+      "boundary_or_nonmanifold_edges": 0,
+      "inconsistent_edges": 0,
+      "degenerate_triangles": 0,
+      "components": 1,
+      "bounds_min_mm": [
+        -77.0,
+        -74.99016571044922,
+        0.0
+      ],
+      "bounds_max_mm": [
+        77.0,
+        74.99016571044922,
+        45.0
+      ],
+      "sha256": "803527ec314d18a7ff0a92580df63a98d5aa88bac1574e8ffc7b895885a4d066"
+    },
+    "drive_cage_nut": {
+      "triangles": 6396,
+      "boundary_or_nonmanifold_edges": 0,
+      "inconsistent_edges": 0,
+      "degenerate_triangles": 0,
+      "components": 1,
+      "bounds_min_mm": [
+        -21.0,
+        -26.0,
+        0.0
+      ],
+      "bounds_max_mm": [
+        21.0,
+        26.0,
+        117.69999694824219
+      ],
+      "sha256": "cb718e23ca6a71e72ec2fc6a981a9b42e2d4626f84d806a7627663ab5a000d78"
+    },
+    "thin_upper_rotor": {
+      "triangles": 2086,
+      "boundary_or_nonmanifold_edges": 0,
+      "inconsistent_edges": 0,
+      "degenerate_triangles": 0,
+      "components": 1,
+      "bounds_min_mm": [
+        -25.027494430541992,
+        -25.027494430541992,
+        1.0000002248489182e-07
+      ],
+      "bounds_max_mm": [
+        25.027494430541992,
+        25.027494430541992,
+        13.949999809265137
+      ],
+      "sha256": "49db58fc75d66c2a416c063ec4a0ad45b913627bb8b8ba0fc845b348af096dd8"
+    },
+    "thin_lower_rotor": {
+      "triangles": 2060,
+      "boundary_or_nonmanifold_edges": 0,
+      "inconsistent_edges": 0,
+      "degenerate_triangles": 0,
+      "components": 1,
+      "bounds_min_mm": [
+        -52.97582244873047,
+        -52.97582244873047,
+        1.0000002248489182e-07
+      ],
+      "bounds_max_mm": [
+        52.97582244873047,
+        52.97582244873047,
+        19.5
+      ],
+      "sha256": "cdc7d427456feecfde95497efdedf2410da6a40d8fd6fb4634f0d16d7a4b2085"
+    },
+    "large_upper_rotor": {
+      "triangles": 1394,
+      "boundary_or_nonmanifold_edges": 0,
+      "inconsistent_edges": 0,
+      "degenerate_triangles": 0,
+      "components": 1,
+      "bounds_min_mm": [
+        -23.959888458251953,
+        -25.032329559326172,
+        1.0000002248489182e-07
+      ],
+      "bounds_max_mm": [
+        23.96018409729004,
+        25.032329559326172,
+        13.050000190734863
+      ],
+      "sha256": "acf065a224ef7b06c51b4a27f9547a67685449855e1e1cc7f104a31c26ee55bf"
+    },
+    "large_lower_rotor": {
+      "triangles": 1400,
+      "boundary_or_nonmanifold_edges": 0,
+      "inconsistent_edges": 0,
+      "degenerate_triangles": 0,
+      "components": 1,
+      "bounds_min_mm": [
+        -44.766693115234375,
+        -46.97938919067383,
+        9.999999406318238e-08
+      ],
+      "bounds_max_mm": [
+        44.767127990722656,
+        46.97938919067383,
+        18.649999618530273
+      ],
+      "sha256": "b05cb0d277ec6cadf47ec9fdb5d4500604c3030ba79fc26cc06f6d92c8c023b5"
+    },
+    "test_base": {
+      "triangles": 44,
+      "boundary_or_nonmanifold_edges": 0,
+      "inconsistent_edges": 0,
+      "degenerate_triangles": 0,
+      "components": 1,
+      "bounds_min_mm": [
+        -15.0,
+        -10.0,
+        0.0
+      ],
+      "bounds_max_mm": [
+        15.0,
+        10.0,
+        27.0
+      ],
+      "sha256": "7bf549b0b43113248ffd1afd8e770a71acddcc93a1a5b31a957ab6e0faaa7203"
+    },
+    "test_shell": {
+      "triangles": 48,
+      "boundary_or_nonmanifold_edges": 0,
+      "inconsistent_edges": 0,
+      "degenerate_triangles": 0,
+      "components": 1,
+      "bounds_min_mm": [
+        -15.0,
+        -4.0,
+        0.0
+      ],
+      "bounds_max_mm": [
+        15.0,
+        4.0,
+        34.0
+      ],
+      "sha256": "52fffe8e48ca6bca35f386b03567da8a82332b4d754dbd0c38407e98c53db951"
+    }
+  }
+}

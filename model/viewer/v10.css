@@ -1,0 +1,17 @@
+
+  :root { color-scheme: light; font-family: "Noto Sans CJK SC", system-ui, sans-serif; background: #f6f4ee; color: #24312e }
+  * { box-sizing: border-box }
+  body { margin: 0 }
+  main { width: min(1100px, calc(100% - 32px)); margin: clamp(1rem, 4vw, 2.8rem) auto }
+  h1 { font-size: clamp(1.65rem, 4vw, 2.4rem); font-weight: 650; margin: 0 0 1rem }
+  .controls, .files { display: flex; flex-wrap: wrap; align-items: center; gap: .55rem }
+  button { border: 1px solid #bdc7bb; color: inherit; font: inherit; padding: .45rem .85rem; background: #fffdf6; border-radius: .5rem }
+  button[aria-pressed="true"] { background: #315c51; border-color: #315c51; color: #fff }
+  button:disabled { opacity: .42 }
+  .stage { position: relative; height: clamp(380px, 66vh, 690px); margin-top: .75rem; background: #eeece4; border-radius: .8rem; overflow: hidden }
+  canvas, .fallback { position: absolute; inset: 0; width: 100%; height: 100% }
+  canvas { touch-action: none }
+  .fallback { object-fit: contain; pointer-events: none }
+  .notice { position: absolute; bottom: .45rem; left: .8rem; right: .8rem; margin: 0; color: #40534a; font-size: .875rem; pointer-events: none }
+  .files { gap: .55rem 1rem; margin-top: 1rem; font-size: .93rem }
+  a { color: #285d50 }

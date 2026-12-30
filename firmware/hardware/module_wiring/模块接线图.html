@@ -1,0 +1,99 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>喂食器模块接线图</title><style>
+body{margin:0;background:#e8edf3;font:16px system-ui,sans-serif;color:#243548}header{padding:16px 22px;background:white;position:sticky;top:0;z-index:1;box-shadow:0 1px 8px #0002}button{font:inherit;padding:8px 16px;margin:4px;border:1px solid #bac5d5;border-radius:8px;background:white;cursor:pointer}button[aria-pressed=true]{background:#243548;color:white}p{margin:6px 0}.drawing{min-width:1000px;max-width:1800px;margin:0 auto}main{overflow:auto}svg{display:block;width:100%;height:auto}.wire{transition:opacity .15s;cursor:help}.wire:hover{filter:drop-shadow(0 0 3px #8398bd)}@media print{header{display:none}.drawing{min-width:0}.wire{opacity:1!important}}
+</style><header><strong>中文模块接线图</strong><p>点按钮突出显示对应线路；鼠标停在线上可查看接线说明。图示端子位置不代表实物针序。</p><nav aria-label="线路类型"><button data-mode="all" aria-pressed="true">全部线路</button><button data-mode="power" aria-pressed="false">12V / 5V 供电</button><button data-mode="ground" aria-pressed="false">公共地线</button><button data-mode="control" aria-pressed="false">按钮与控制</button><button data-mode="motor" aria-pressed="false">电机两根线</button></nav></header><main><div class="drawing"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1800 1160" role="img" aria-labelledby="title desc" style="font-family:Noto Sans CJK SC,Noto Sans CJK JP,sans-serif">
+<title id="title">小猫喂食器：现成模块接线图</title><desc id="desc">ESP32-S3-CAM开发板、12V转5V降压模块、DRV8871驱动模块、两线电机与喂食按钮。按端子名称接线，不表示实际针脚排列。</desc>
+<rect x="1" y="1" width="1798" height="1158" rx="0" fill="#f7f9fc" stroke="#f7f9fc" stroke-width="2"/>
+<text x="60" y="66" font-size="38" fill="#243548" text-anchor="start" font-weight="700">小猫喂食器 · 现成模块接线图</text>
+<text x="60" y="110" font-size="23" fill="#243548" text-anchor="start" font-weight="400">按实物端子丝印接线，确认开发板引出 IO1、IO42 和 IO14。</text>
+<text x="60" y="147" font-size="21" fill="#a64b11" text-anchor="start" font-weight="400">适用于支持 3.3V 逻辑的 IN1 / IN2 型 DRV8871 模块。12V 电机支路仅适用于额定 12V 的电机。</text>
+<rect x="60" y="190" width="220" height="190" rx="16" fill="#fff1f2" stroke="#e7a9ae" stroke-width="2"/>
+<text x="170" y="234" font-size="25" fill="#243548" text-anchor="middle" font-weight="700">① DC 电源输入</text>
+<text x="170" y="298" font-size="20" fill="#243548" text-anchor="middle" font-weight="400">12V DC 适配器</text>
+<text x="170" y="329" font-size="19" fill="#243548" text-anchor="middle" font-weight="400">配套圆孔座引出两线</text>
+<text x="170" y="357" font-size="18" fill="#a64b11" text-anchor="middle" font-weight="400">核对中心正极</text>
+<rect x="620" y="190" width="360" height="210" rx="16" fill="#eaf1ff" stroke="#98b6ef" stroke-width="2"/>
+<text x="800" y="234" font-size="27" fill="#243548" text-anchor="middle" font-weight="700">② 现成降压模块</text>
+<text x="800" y="292" font-size="30" fill="#1d4ed8" text-anchor="middle" font-weight="700">12V → 5V</text>
+<text x="800" y="371" font-size="19" fill="#1d4ed8" text-anchor="middle" font-weight="400">接 ESP32 前，先测输出为 5V</text>
+<rect x="1190" y="190" width="420" height="290" rx="16" fill="#e7f6ec" stroke="#8bc9a2" stroke-width="2"/>
+<text x="1400" y="234" font-size="26" fill="#243548" text-anchor="middle" font-weight="700">③ ESP32-S3-CAM 开发板</text>
+<text x="1400" y="300" font-size="22" fill="#243548" text-anchor="middle" font-weight="400">已有开发板，直接接接口</text>
+<text x="1400" y="371" font-size="20" fill="#15803d" text-anchor="middle" font-weight="400">3V3 端本图不接电源</text>
+<text x="1400" y="431" font-size="20" fill="#243548" text-anchor="middle" font-weight="400">控制线只连接 GPIO</text>
+<rect x="620" y="565" width="360" height="250" rx="16" fill="#f0eaff" stroke="#bca2ea" stroke-width="2"/>
+<text x="800" y="613" font-size="25" fill="#243548" text-anchor="middle" font-weight="700">④ DRV8871 驱动模块</text>
+<text x="800" y="675" font-size="20" fill="#6d28d9" text-anchor="middle" font-weight="400">接 IN1 / IN2 型模块</text>
+<text x="800" y="717" font-size="20" fill="#243548" text-anchor="middle" font-weight="400">限流值须匹配电机</text>
+<text x="800" y="754" font-size="17" fill="#243548" text-anchor="middle" font-weight="400">模块需自带限流 / 去耦电路</text>
+<rect x="1200" y="610" width="300" height="185" rx="16" fill="#fff3e7" stroke="#efc49a" stroke-width="2"/>
+<text x="1350" y="645" font-size="25" fill="#243548" text-anchor="middle" font-weight="700">⑤ 减速电机</text>
+<circle cx="1350" cy="705" r="34" fill="white" stroke="#a16207" stroke-width="3"/>
+<text x="1350" y="716" font-size="30" fill="#92400e" text-anchor="middle" font-weight="700">M</text>
+<text x="1350" y="774" font-size="18" fill="#243548" text-anchor="middle" font-weight="400">只接电机的两根电源线</text>
+<rect x="1570" y="600" width="180" height="170" rx="16" fill="#fce7f3" stroke="#e5a4c6" stroke-width="2"/>
+<text x="1660" y="645" font-size="23" fill="#be185d" text-anchor="middle" font-weight="700">⑥ 喂食按钮</text>
+<text x="1660" y="688" font-size="19" fill="#243548" text-anchor="middle" font-weight="400">常开、自复位</text>
+<text x="1660" y="728" font-size="18" fill="#243548" text-anchor="middle" font-weight="400">按住转 / 松开停</text>
+<g class="wire" data-group="ground" tabindex="0"><title>公共GND接线汇合点。电机电流直接回电源负极，不经过ESP32小信号线。</title><polyline points="170,900 1700,900" fill="none" stroke="#fff" stroke-width="14" stroke-linejoin="round"/><polyline points="170,900 1700,900" fill="none" stroke="#475569" stroke-width="8" stroke-linejoin="round"/></g>
+<g class="wire" data-group="ground" tabindex="0"><title>电源负极 → 公共GND</title><polyline points="170,380 170,900" fill="none" stroke="#fff" stroke-width="12" stroke-linejoin="round"/><polyline points="170,380 170,900" fill="none" stroke="#475569" stroke-width="6" stroke-linejoin="round"/></g>
+<g class="wire" data-group="ground" tabindex="0"><title>降压IN− → 公共GND</title><polyline points="620,335 550,335 550,900" fill="none" stroke="#fff" stroke-width="12" stroke-linejoin="round"/><polyline points="620,335 550,335 550,900" fill="none" stroke="#475569" stroke-width="6" stroke-linejoin="round"/></g>
+<g class="wire" data-group="ground" tabindex="0"><title>降压OUT− → ESP32 GND</title><polyline points="980,335 1190,335" fill="none" stroke="#fff" stroke-width="12" stroke-linejoin="round"/><polyline points="980,335 1190,335" fill="none" stroke="#475569" stroke-width="6" stroke-linejoin="round"/></g>
+<g class="wire" data-group="ground" tabindex="0"><title>降压OUT−与ESP32 GND → 公共GND</title><polyline points="1070,335 1070,900" fill="none" stroke="#fff" stroke-width="12" stroke-linejoin="round"/><polyline points="1070,335 1070,900" fill="none" stroke="#475569" stroke-width="6" stroke-linejoin="round"/></g>
+<g class="wire" data-group="ground" tabindex="0"><title>驱动GND → 公共GND</title><polyline points="620,700 580,700 580,900" fill="none" stroke="#fff" stroke-width="12" stroke-linejoin="round"/><polyline points="620,700 580,700 580,900" fill="none" stroke="#475569" stroke-width="6" stroke-linejoin="round"/></g>
+<g class="wire" data-group="ground" tabindex="0"><title>按钮另一触点 → 公共GND</title><polyline points="1660,770 1660,900" fill="none" stroke="#fff" stroke-width="12" stroke-linejoin="round"/><polyline points="1660,770 1660,900" fill="none" stroke="#475569" stroke-width="6" stroke-linejoin="round"/></g>
+<g class="wire" data-group="power" tabindex="0"><title>12V正极 → 保险丝座</title><polyline points="280,260 310,260" fill="none" stroke="#fff" stroke-width="12" stroke-linejoin="round"/><polyline points="280,260 310,260" fill="none" stroke="#dc2626" stroke-width="6" stroke-linejoin="round"/></g>
+<rect x="310" y="240" width="75" height="40" rx="4" fill="#fff" stroke="#dc2626" stroke-width="2"/>
+<text x="347.5" y="267" font-size="18" fill="#dc2626" text-anchor="middle" font-weight="400">保险丝</text>
+<g class="wire" data-group="power" tabindex="0"><title>保险丝 → 总电源开关</title><polyline points="385,260 420,260" fill="none" stroke="#fff" stroke-width="12" stroke-linejoin="round"/><polyline points="385,260 420,260" fill="none" stroke="#dc2626" stroke-width="6" stroke-linejoin="round"/></g>
+<g class="wire" data-group="power"><title>保持型总电源开关，图示为断开。不是喂食按钮。</title><circle cx="420" cy="260" r="5" fill="white" stroke="#dc2626" stroke-width="3"/><path d="M420 260 L470 231 M477 260 L505 260" fill="none" stroke="#dc2626" stroke-width="5"/><circle cx="477" cy="260" r="5" fill="white" stroke="#dc2626" stroke-width="3"/></g>
+<text x="397" y="310" font-size="16" fill="#a64b11" text-anchor="middle" font-weight="400">保险丝和开关按直流负载选型</text>
+<g class="wire" data-group="power" tabindex="0"><title>开关后12V → 降压IN+</title><polyline points="505,260 620,260" fill="none" stroke="#fff" stroke-width="12" stroke-linejoin="round"/><polyline points="505,260 620,260" fill="none" stroke="#dc2626" stroke-width="6" stroke-linejoin="round"/></g>
+<g class="wire" data-group="power" tabindex="0"><title>开关后12V → 驱动VM/VIN（电机电源正极）</title><polyline points="505,260 505,625 620,625" fill="none" stroke="#fff" stroke-width="12" stroke-linejoin="round"/><polyline points="505,260 505,625 620,625" fill="none" stroke="#dc2626" stroke-width="6" stroke-linejoin="round"/></g>
+<circle cx="505" cy="260" r="6" fill="#dc2626"/>
+<text x="492" y="449" font-size="22" fill="#dc2626" text-anchor="end" font-weight="700">12V</text>
+<g class="wire" data-group="power" tabindex="0"><title>降压OUT+ → 外部5V可拔接头</title><polyline points="980,260 1060,260" fill="none" stroke="#fff" stroke-width="12" stroke-linejoin="round"/><polyline points="980,260 1060,260" fill="none" stroke="#2563eb" stroke-width="6" stroke-linejoin="round"/></g>
+<rect x="1060" y="245" width="60" height="30" rx="4" fill="#fff" stroke="#2563eb" stroke-width="2"/>
+<g class="wire" data-group="power" tabindex="0"><title>外部5V接头 → ESP32 5V/VCC（确认是5V输入端）</title><polyline points="1120,260 1190,260" fill="none" stroke="#fff" stroke-width="12" stroke-linejoin="round"/><polyline points="1120,260 1190,260" fill="none" stroke="#2563eb" stroke-width="6" stroke-linejoin="round"/></g>
+<text x="1090" y="220" font-size="19" fill="#2563eb" text-anchor="middle" font-weight="700">可拔 5V 接头</text>
+<text x="1090" y="300" font-size="18" fill="#2563eb" text-anchor="middle" font-weight="400">插 USB 前断开</text>
+<g class="wire" data-group="control" tabindex="0"><title>ESP32 GPIO1 / IO1 → DRV8871 IN1：PWM启停/调速</title><polyline points="1250,480 1250,520 740,520 740,565" fill="none" stroke="#fff" stroke-width="12" stroke-linejoin="round"/><polyline points="1250,480 1250,520 740,520 740,565" fill="none" stroke="#7c3aed" stroke-width="6" stroke-linejoin="round"/></g>
+<text x="900" y="502" font-size="22" fill="#7c3aed" text-anchor="middle" font-weight="700">GPIO1 → IN1 正转 PWM</text>
+<g class="wire" data-group="control" tabindex="0"><title>ESP32 GPIO42 / IO42 → DRV8871 IN2（反转 PWM，IN2 只接 GPIO42）</title><polyline points="1450,480 1450,555 850,555 850,565" fill="none" stroke="#fff" stroke-width="12" stroke-linejoin="round"/><polyline points="1450,480 1450,555 850,555 850,565" fill="none" stroke="#7c3aed" stroke-width="6" stroke-linejoin="round"/></g>
+<text x="1230" y="580" font-size="20" fill="#7c3aed" text-anchor="middle" font-weight="700">GPIO42 → IN2 反转 PWM</text>
+<g class="wire" data-group="control" tabindex="0"><title>ESP32 GPIO14 / IO14 → 按钮一个触点；固件内部上拉，按下接地</title><polyline points="1610,400 1660,400 1660,600" fill="none" stroke="#fff" stroke-width="12" stroke-linejoin="round"/><polyline points="1610,400 1660,400 1660,600" fill="none" stroke="#7c3aed" stroke-width="6" stroke-linejoin="round"/></g>
+<text x="1677" y="490" font-size="19" fill="#7c3aed" text-anchor="start" font-weight="400">GPIO14</text>
+<g class="wire" data-group="motor" tabindex="0"><title>驱动OUT1 → 电机线A；不是GND</title><polyline points="980,650 1200,650" fill="none" stroke="#fff" stroke-width="12" stroke-linejoin="round"/><polyline points="980,650 1200,650" fill="none" stroke="#ea580c" stroke-width="6" stroke-linejoin="round"/></g>
+<g class="wire" data-group="motor" tabindex="0"><title>驱动OUT2 → 电机线B；不是GND</title><polyline points="980,735 1200,735" fill="none" stroke="#fff" stroke-width="12" stroke-linejoin="round"/><polyline points="980,735 1200,735" fill="none" stroke="#a16207" stroke-width="6" stroke-linejoin="round"/></g>
+<text x="1135" y="630" font-size="19" fill="#ea580c" text-anchor="middle" font-weight="400">电机线 A</text>
+<text x="1135" y="772" font-size="19" fill="#a16207" text-anchor="middle" font-weight="400">电机线 B</text>
+<circle cx="170" cy="900" r="6" fill="#475569"/>
+<circle cx="550" cy="900" r="6" fill="#475569"/>
+<circle cx="580" cy="900" r="6" fill="#475569"/>
+<circle cx="1070" cy="900" r="6" fill="#475569"/>
+<circle cx="1660" cy="900" r="6" fill="#475569"/>
+<circle cx="1070" cy="335" r="6" fill="#475569"/>
+<text x="1010" y="942" font-size="22" fill="#475569" text-anchor="middle" font-weight="700">GND = 公共负极 / 0V；黑色线相连。电机输出 OUT1、OUT2 都不能另接 GND。</text>
+<text x="295" y="229" font-size="19" fill="#dc2626" text-anchor="start" font-weight="700">+12V</text>
+<text x="145" y="409" font-size="19" fill="#475569" text-anchor="end" font-weight="700">− / GND</text>
+<text x="637" y="267" font-size="19" fill="#dc2626" text-anchor="start" font-weight="700">IN+</text>
+<text x="637" y="342" font-size="19" fill="#475569" text-anchor="start" font-weight="700">IN−</text>
+<text x="965" y="267" font-size="19" fill="#2563eb" text-anchor="end" font-weight="700">OUT+</text>
+<text x="965" y="342" font-size="19" fill="#475569" text-anchor="end" font-weight="700">OUT−</text>
+<text x="1207" y="267" font-size="19" fill="#2563eb" text-anchor="start" font-weight="700">5V / VCC*</text>
+<text x="1207" y="342" font-size="19" fill="#475569" text-anchor="start" font-weight="700">GND</text>
+<text x="1268" y="465" font-size="19" fill="#7c3aed" text-anchor="start" font-weight="700">IO1</text>
+<text x="1468" y="465" font-size="19" fill="#7c3aed" text-anchor="start" font-weight="700">IO42</text>
+<text x="1594" y="407" font-size="19" fill="#7c3aed" text-anchor="end" font-weight="700">IO14</text>
+<text x="637" y="636" font-size="19" fill="#dc2626" text-anchor="start" font-weight="700">VM / VIN</text>
+<text x="637" y="707" font-size="19" fill="#475569" text-anchor="start" font-weight="700">GND</text>
+<text x="727" y="552" font-size="19" fill="#7c3aed" text-anchor="end" font-weight="700">IN1</text>
+<text x="850" y="545" font-size="19" fill="#7c3aed" text-anchor="middle" font-weight="700">IN2</text>
+<text x="965" y="657" font-size="19" fill="#ea580c" text-anchor="end" font-weight="700">OUT1</text>
+<text x="965" y="742" font-size="19" fill="#a16207" text-anchor="end" font-weight="700">OUT2</text>
+<rect x="60" y="980" width="1680" height="135" rx="12" fill="#fff" stroke="#cbd5e1" stroke-width="2"/>
+<text x="85" y="1017" font-size="22" fill="#243548" text-anchor="start" font-weight="700">读图：红 = 12V，蓝 = 5V，灰黑 = GND，紫 = 控制，橙 / 棕 = 电机两线。交叉无圆点 = 不连接。</text>
+<text x="85" y="1054" font-size="20" fill="#a64b11" text-anchor="start" font-weight="400">* VCC 只有在实际开发板说明确认为 5V 输入时才接。严禁把 12V 接入 ESP32 的 5V、3V3 或 GPIO。</text>
+<text x="85" y="1089" font-size="20" fill="#243548" text-anchor="start" font-weight="400">断电接线。确认 IN2 未接地再连 GPIO42。两路 PWM 为 0 时停止，运行中先停止再换向。</text>
+</svg></div></main><script>
+document.querySelectorAll('button[data-mode]').forEach(b=>b.onclick=()=>{const mode=b.dataset.mode;document.querySelectorAll('button[data-mode]').forEach(x=>x.setAttribute('aria-pressed',x===b));document.querySelectorAll('.wire').forEach(w=>w.style.opacity=mode==='all'||w.dataset.group===mode?'1':'.12');});
+</script></html>

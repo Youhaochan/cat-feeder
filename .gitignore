@@ -1,0 +1,14 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.pio/
+.vscode/
+.idea/
+.DS_Store
+.env
+network_config.h
+*.bin
+*.elf
+*.map

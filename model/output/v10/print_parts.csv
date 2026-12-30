@@ -1,0 +1,27 @@
+﻿状态,零件,数量,文件,摆放说明
+通用,双段 D 形打印主轴,1,stl/shaft.stl,侧放，支撑轴颈，清理后试配，顶端攻 M3
+通用,轴承外圈隔套,1,stl/outer_spacer.stl,平放，检查厚度 2 mm
+通用,轴承内圈隔套,1,stl/inner_spacer.stl,平放，与外圈隔套配对等高
+通用,联轴器止退套,1,stl/retainer.stl,平放，检查轴向游隙
+通用,一体机座外壳,1,stl/shell.stl,顶面朝下，支撑出粮窗、局部挡墙、碗挂轨与旋扣顶唇，清理卡窗
+通用,电机和电控共用底板,1,stl/base.stl,平放，建议 PETG，清理四个扣头下方支撑
+热熔机架,同轴电机与双轴承支架,1,stl/drive_cage.stl,支撑电机横板与轴承底台，清理轴承座，脚底热熔四颗 Ø5×6，顶部两孔攻 M3
+通用,轴承外圈压板,1,stl/bearing_keeper.stl,
+通用,环形斜坡粮桶,1,stl/hopper.stl,桶口朝下，支撑外侧卡耳
+通用,粮桶顶盖,1,stl/lid.stl,
+通用,旋扣提拉止退销,1,stl/hopper_latch.stl,销杆沿层面打印
+通用,可提洗下腔内胆,1,stl/liner.stl,支撑顶部承重法兰下沿
+通用,带后侧层间口的扫粮圆盘,1,stl/separator.stl,
+常规套装,常规上层四弧片拨轮,1,stl/upper_rotor.stl,
+常规套装,常规下层四弧片拨轮,1,stl/lower_rotor.stl,中部短止抬柱朝上
+通用,拨轮手拧帽,1,stl/knob.stl,圆柱头沉孔朝上
+通用,带前盖的低位滑道,1,stl/chute.stl,侧躺打印，支撑前盖两侧和滑面
+通用,滑道提拉止退销,1,stl/chute_key.stl,销杆沿层面打印
+通用,双挂耳 Ø150 猫碗,1,stl/bowl.stl,碗底朝下，支撑两侧挂耳
+替换机架,普通螺母侧插机架,1,stl/drive_cage_nut.stl,替换 drive_cage.stl，脚底侧插四颗 M3 普通螺母，顶部两孔攻 M3
+薄片粮试验,上拨轮,1,stl/thin_upper_rotor.stl,成对替换常规拨轮，叶片底面贴床
+薄片粮试验,下拨轮,1,stl/thin_lower_rotor.stl,成对替换常规拨轮，叶片底面贴床
+大颗粒及冻干试验,上拨轮,1,stl/large_upper_rotor.stl,成对替换常规拨轮，叶片底面贴床
+大颗粒及冻干试验,下拨轮,1,stl/large_lower_rotor.stl,成对替换常规拨轮，叶片底面贴床
+可选试片,电机和电控共用底板试片,1,stl/test_base.stl,试扣用，无需装入整机
+可选试片,一体机座外壳试片,1,stl/test_shell.stl,试扣用，无需装入整机

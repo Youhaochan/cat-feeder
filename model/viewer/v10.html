@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>V10 旋扣直驱喂食器</title>
+<style>@@STYLE@@
+select { font: inherit; padding: .4rem; background: #fffdf6; color: inherit; border: 1px solid #bdc7bb; border-radius: .5rem }</style>
+</head>
+<body>
+<main>
+  <h1>V10 旋扣直驱喂食器</h1>
+  <div class="controls" aria-label="装配视图">
+    <button type="button" data-view="full" aria-pressed="true" disabled>整机</button>
+    <button type="button" data-view="drive" aria-pressed="false" disabled>粮路与传动</button>
+    <button type="button" data-view="explode" aria-pressed="false" disabled>整机爆炸</button>
+    <button type="button" data-view="wash" aria-pressed="false" disabled>拆洗分解</button>
+    <button type="button" data-view="bowl" aria-pressed="false" disabled>猫碗挂扣</button>
+    <label>拨轮
+      <select id="variant">
+        <option value="standard">常规干粮</option>
+        <option value="thin">薄片粮</option>
+        <option value="large">大颗粒 / 冻干</option>
+      </select>
+    </label>
+    <button type="button" id="spin" aria-pressed="false" disabled>转动拨轮</button>
+    <button type="button" id="reset" disabled>复位视角</button>
+  </div>
+  <label id="explosion" hidden>爆炸间距
+    <input id="progress" type="range" min="0" max="100" value="100">
+    <output id="readout" for="progress">100%</output>
+  </label>
+  <label id="release" hidden>提起 3.8 mm → 前抽
+    <input id="travel" type="range" min="0" max="100" value="0">
+  </label>
+  <div class="stage">
+    <canvas id="model" tabindex="0" aria-label="V10 三维装配，方向键旋转，Home 复位"></canvas>
+    <img class="fallback" id="fallback" src="data:image/png;base64,@@PNG@@" alt="V10 圆桶、低位滑道和粮碗">
+    <p class="notice" id="notice" aria-live="polite">载入三维模型</p>
+  </div>
+  <div class="files">
+    <a href="assembly_guide.html">滑动爆炸图与分步装配</a>
+    <a href="step/assembly.step">整机 STEP</a>
+    <a href="assembly_exploded.png">整机爆炸图</a>
+    <a href="step/assembly_exploded.step">爆炸 STEP</a>
+    <a href="hardware.csv">五金与电气清单</a>
+    <a href="section.png">结构剖视图</a>
+    <a href="rotors.png">主轴与拨轮</a>
+    <a href="wash_exploded.png">拆洗分解图</a>
+    <a href="print_pack.zip">STL 打印包</a>
+    <a href="README.md">装配说明</a>
+  </div>
+</main>
+<script type="application/json" id="geometry">@@DATA@@</script>
+<script>@@SCRIPT@@</script>
+</body>
+</html>

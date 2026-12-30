@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>@@PAGE_TITLE@@</title>
+<style>
+@@STYLE@@
+.rollup { display:flex; flex-wrap:wrap; gap:.6rem 1.25rem; margin:.7rem 0 .9rem }
+.open-note { margin:.7rem 0; color:var(--muted); font-size:.89rem }
+#parts, #hidden-parts { min-width: 0; max-width: min(55vw, 26rem) }
+#progress { touch-action: pan-y }
+@media (max-width:760px) { .workbench { grid-template-columns: minmax(0,1fr) } }
+</style>
+</head>
+<body>
+<header class="site-header"><div class="wrap top">
+  <div class="brand"><b>@@BRAND@@</b> @@EDITION@@</div>
+  <nav aria-label="页面"><a href="#assembly">装配</a><a href="#reprint">重打清单</a><a href="#bom">整机 BOM</a></nav>
+</div></header>
+<main class="wrap">
+  <div class="intro" id="assembly"><div><h1>@@HEADING@@</h1>
+    <p id="model-summary">查看从前后底座到粮仓盖的完整装配。</p></div>
+    <a class="button" href="@@EXPLODED_IMAGE@@">整机爆炸图 PNG</a>
+  </div>
+  <div class="workbench">
+    <section class="card" aria-label="交互式三维装配图">
+      <div class="viewer-toolbar" aria-label="视图">
+        <button type="button" data-mode="explode">整机爆炸图</button>
+        <button type="button" data-mode="step">分步装配</button>
+        <button type="button" data-mode="full">完整装配</button>
+        <button type="button" data-mode="motion">上下翼片转动</button>
+      </div>
+      <div class="stage">
+        <canvas id="model" tabindex="0" aria-label="3D 装配模型。方向键可旋转，Home 复位"></canvas>
+        <div class="mode-label" id="view-label"></div>
+        <div class="camera">
+          <button type="button" id="zoom-in" aria-label="放大">＋</button>
+          <button type="button" id="zoom-out" aria-label="缩小">－</button>
+          <button type="button" id="reset" aria-label="复位视角">复位</button>
+        </div>
+        <div class="controls-hint">拖拽旋转 · 滚轮缩放 · Shift＋拖拽平移 · 点击零件选中</div>
+        <div class="fallback" id="fallback">
+          <p id="fallback-status">正在载入 3D。也可直接打开整机爆炸图。</p>
+          <img src="data:image/png;base64,@@FALLBACK@@" alt="@@BRAND@@ 整机爆炸图">
+        </div>
+      </div>
+      <div class="control-deck">
+        <div class="range-row" id="range-row"><label for="progress" id="range-label">爆炸间距</label>
+          <input id="progress" type="range" min="0" max="100" value="100">
+          <output class="readout" id="readout" for="progress">100%</output>
+        </div>
+        <div id="lift-controls" hidden>
+          <div class="range-row"><label for="upper-lift">上层第 1 片抬升</label>
+            <input id="upper-lift" data-lift="upper_leaf_1" type="range" min="0" max="2" step="0.1" value="0">
+            <output class="readout" for="upper-lift">0.0 mm</output>
+          </div>
+          <div class="range-row"><label for="lower-lift">下层第 1 片抬升</label>
+            <input id="lower-lift" data-lift="lower_leaf_1" type="range" min="0" max="2" step="0.1" value="0">
+            <output class="readout" for="lower-lift">0.0 mm</output>
+          </div>
+        </div>
+        <label class="toggle" id="context-row" hidden><input id="context" type="checkbox" checked> 显示前面装好的零件</label>
+        <div class="inline">
+          <button type="button" id="play">播放装配</button>
+          <label class="part-select">定位零件 <select id="parts"></select></label>
+          <button type="button" id="focus" disabled>放大所选</button>
+          <button type="button" id="hide-part" disabled>隐藏所选</button>
+        </div>
+        <div class="inline" id="hidden-row" hidden>
+          <label class="part-select">已隐藏 <select id="hidden-parts"></select></label>
+          <button type="button" id="restore-part">恢复该件</button>
+          <button type="button" id="restore-all">恢复全部</button>
+        </div>
+      </div>
+    </section>
+    <aside class="card guide" aria-labelledby="steps-title">
+      <div class="guide-head"><h2 id="steps-title">安装步骤</h2></div>
+      <div class="step-list" id="steps"></div>
+      <div class="guide-detail" id="guide-detail" aria-live="polite"></div>
+    </aside>
+  </div>
+  <section class="card below" id="reprint" aria-labelledby="reprint-title">
+    <div class="section-title">
+      <div><h2 id="reprint-title">当前重打清单</h2><p>@@REPRINT_SUMMARY@@</p></div>
+      @@REPRINT_ACTION@@
+    </div>
+    <p class="open-note">@@REPRINT_NOTE@@</p>
+    <div class="rollup" id="reprint-links"></div>
+  </section>
+  <section class="card below" id="bom" aria-labelledby="bom-title">
+    <div class="section-title"><div><h2 id="bom-title">整机物料清单</h2>
+      <p>@@BOM_SUMMARY@@</p></div>
+      <a class="button" id="csv-download" download="@@BOM_FILE@@" href="@@BOM_FILE@@">下载 CSV</a></div>
+    <div class="tabs" aria-label="物料类别">
+      @@BOM_TABS@@
+    </div>
+    <div class="table-scroll"><table class="bom-table" id="bom-table"></table></div>
+  </section>
+  <footer class="footer">
+    <div class="rollup">@@FOOTER_LINKS@@</div>
+    部分五金和电子件为安装参考包络。外置电源与走线按实物连接。爆炸间距用于显示装配关系。
+  </footer>
+</main>
+<script id="payload" type="application/json">@@DATA@@</script>
+<script>
+@@APP@@
+</script>
+</body>
+</html>
